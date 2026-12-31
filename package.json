@@ -1,0 +1,16 @@
+{
+  "name": "still-studio",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=22.22.0"
+  },
+  "dependencies": {
+    "@fal-ai/client": "1.11.0-alpha.4"
+  }
+}
